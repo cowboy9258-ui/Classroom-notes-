@@ -1,0 +1,6 @@
+{
+  "name": "Class Notes",
+  "description": "Personal study space with class notebooks, assignment tracking, lecture recording with live transcription, fillable worksheet scanning and PDF export, document importing, and AI study notes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
